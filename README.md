@@ -17,6 +17,7 @@ The skills I actually use, open and self-installing. Noncommercial use, free.
 | **[portfolio-builder](https://github.com/brittanyslay/portfolio-builder)** | Builds a truthful, well-designed personal portfolio from real history. Refuses to fabricate; runs its own design-critique loop. |
 | **[competitive-intel](https://github.com/brittanyslay/competitive-intel)** | A plugin that tracks competitors across LinkedIn, news, reviews, jobs, and regulatory signals, then writes an executive brief and sales battlecards, on a schedule. |
 | **[api-dashboard-builder](https://github.com/brittanyslay/api-dashboard-builder)** | Turns the APIs you already have into a clean, live, self-contained dashboard, in your brand colors. |
+| **[email-campaign-agent](https://github.com/brittanyslay/email-campaign-agent)** | A bring-your-own-key assistant that plans, drafts, QAs, and schedules a Mailchimp or ESP campaign or drip. Defaults to drafts, never sends without an explicit confirmation. |
 
 More, with install steps and how-to, at **[brittanyslay.com/skills](https://brittanyslay.com/skills)**.
 
